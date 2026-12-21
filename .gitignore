@@ -1,0 +1,34 @@
+# PhpStorm
+.idea/
+*.iml
+
+# Composer
+/vendor/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Bitrix core and uploaded files
+/bitrix/
+/upload/
+
+# Logs
+*.log
+
+# Database dumps
+*.sql
+*.sql.gz
+*.dump
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
