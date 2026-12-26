@@ -1,0 +1,38 @@
+.ui-entity-editor-content-block.tmc-field-hidden {
+    display: none !important;
+}
+
+[data-tmc-priority="normal"] {
+    --tmc-color: #8bc34a;
+}
+
+[data-tmc-priority="urgent"] {
+    --tmc-color: #ff9800;
+}
+
+[data-tmc-priority="critical"] {
+    --tmc-color: #ff5722;
+}
+
+td.main-grid-cell[data-tmc-priority],
+.main-kanban-item[data-tmc-priority] .crm-kanban-item {
+    background-color: var(--tmc-color) !important;
+}
+
+td.main-grid-cell[data-tmc-priority],
+td.main-grid-cell[data-tmc-priority] .main-grid-cell-content {
+    color: #fff !important;
+}
+
+.main-kanban-item[data-tmc-priority] .crm-kanban-item :is(
+    .crm-kanban-item-title,
+    .crm-kanban-item-title a,
+    .crm-kanban-item-title-link,
+    .crm-kanban-item-title-text,
+    .crm-kanban-item-fields-item-name,
+    .crm-kanban-item-fields-item-title,
+    .crm-kanban-item-fields-item > :has(+ .crm-kanban-item-fields-item-value)
+) {
+    color: #fff !important;
+    text-shadow: 0 1px 2px rgb(0 0 0 / 35%);
+}

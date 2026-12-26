@@ -8,9 +8,11 @@ use Bitrix\Main\Loader;
 use Bitrix\Main\Page\Asset;
 use Bitrix\UI\Buttons\Color;
 use Bitrix\UI\Toolbar\Facade\Toolbar;
+use Tmc\RequestFields;
 use Tmc\RequestRevision;
 
 Loader::registerAutoLoadClasses(null, [
+    RequestFields::class => '/local/php_interface/tmc/RequestFields.php',
     RequestRevision::class => '/local/php_interface/tmc/RequestRevision.php',
 ]);
 
@@ -42,4 +44,10 @@ EventManager::getInstance()->addEventHandler(
             error_log('[tmc.revision] ' . $error->getMessage());
         }
     }
+);
+
+EventManager::getInstance()->addEventHandlerCompatible(
+    'main',
+    'OnProlog',
+    [RequestFields::class, 'loadExtension']
 );
