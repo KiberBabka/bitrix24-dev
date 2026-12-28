@@ -1,4 +1,5 @@
 BX.ready(() => {
+    // 	Задание №1
     let button = document.querySelector('[data-tmc-revision]');
 
     if (button?.dataset.tmcBound === 'yes') {
