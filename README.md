@@ -1,13 +1,12 @@
 # Bitrix24 Development
 
-Проект разработки функциональности для коробочной версии
+Проект-тестовое задание
 1С-Битрикс24 Энтерпрайз для PostgreSQL.
 
 ## Технологии
 
 - PHP 8.4
 - Bitrix Framework D7
-- Bitrix ORM
 - PostgreSQL 16
 - JavaScript
 - Composer
@@ -24,4 +23,3 @@
 
 - local/ — исходный код расширений Битрикс24
 - docs/ — техническая документация
-- tests/ — тесты
