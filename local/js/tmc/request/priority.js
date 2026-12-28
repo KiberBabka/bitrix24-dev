@@ -1,4 +1,5 @@
 BX.ready(() => {
+    // 	Задание №2
     const cell = 'td[data-column-id="UF_CRM_4_PRIORITY"]';
     const item = '.main-kanban-item[data-id]';
     if (location.pathname.includes('/details/') && !document.querySelector(`${cell}, ${item}`)) {
