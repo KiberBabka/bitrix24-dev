@@ -1,5 +1,5 @@
 <?php
-
+// 	Задания №1, №2, №3
 declare(strict_types=1);
 
 use Bitrix\Main\Event;
