@@ -1,4 +1,5 @@
 BX.ready(() => {
+    // 	Задание №3
     const endpoint = document.querySelector('meta[name="lead-history-url"]')?.content;
     if (!endpoint) {
         return;
