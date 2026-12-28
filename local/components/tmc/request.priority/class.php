@@ -1,5 +1,5 @@
 <?php
-
+// 	Задание №2
 declare(strict_types=1);
 
 use Bitrix\Main\Engine\ActionFilter;
