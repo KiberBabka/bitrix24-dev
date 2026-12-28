@@ -1,4 +1,5 @@
 BX.ready(() => {
+    // 	Задание №2
     const prefix = 'UF_CRM_4_';
     const vasilek = '30';
     const construction = '31';
